@@ -1,0 +1,9 @@
+enabled_tools = [
+  "get_status", "get_squad", "get_fitness", "get_staff", "get_training",
+  "get_tactics", "get_role_fit", "get_squad_depth", "get_tactic_options", "get_set_pieces",
+  "get_matches", "get_match", "get_match_charts", "get_live_match",
+  "get_formation_analysis", "get_goal_analysis", "get_data_hub", "get_opposition_report",
+  "get_expected_lineup", "get_expected_tactics", "get_player", "get_scouting", "get_scouted_players",
+  "get_competitions", "get_league_table", "get_cup_bracket", "get_competition_stats",
+  "get_expiring_contracts_by_league", "get_finances", "get_inbox"
+]

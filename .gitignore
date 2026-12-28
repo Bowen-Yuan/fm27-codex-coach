@@ -1,0 +1,30 @@
+# Private local data and generated configurations
+.codex/
+coach-data/
+logs/
+reports/
+backups/
+*.fm
+*.lnk
+*.log
+*.env
+.env*
+*.pem
+*.key
+*.local.json
+# Dependencies, caches and build products
+.dotnet/
+FootballManagerMCP/
+runtime/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.dll
+*.exe
+*.zip
+.vscode/
+.idea/
+.pytest_cache/
+
+*.csv
